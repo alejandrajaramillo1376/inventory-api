@@ -1,57 +1,41 @@
-# Documentación de la API - Inventory Demo
+# Documentación manual de la API - Inventory Demo
 
-Esta documentación describe todos los endpoints disponibles en la API de inventario.
-
-Base URL: `http://localhost:8080`
-
-
-- **Ruta:** /products
+## Obtener todos los productos
+- **Ruta:** /api/products
 - **Método:** GET
-- **Descripción:** Devuelve todos los productos.
+- **Descripción:** Devuelve todos los productos
 - **Request Body:** ninguno
 - **Response (ejemplo JSON):**
-[
-  {
-    "id": 1,
-    "name": "Producto 1",
-    "sku": "SKU001",
-    "price": 100.0
-  }
-]
-- **Códigos HTTP esperados:** 200 OK, 500 Internal Server Error
-- **Ejemplo de curl:**
-curl -X GET http://localhost:8080/products
-
-### Obtener todos lo# Documentación de la API - Inventory
-
-## Listar productos
-
-- **Ruta:** /products
-- **Método:** GET
-- **Descripción:** Devuelve la lista completa de productos.
-- **Request Body:** ninguno
-- **Response (ejemplo JSON):**
-```json
 [
   {
     "id": 1,
     "name": "Producto 1",
     "sku": "SKU001",
     "price": 100.0,
-    "description": "Descripción del producto",
+    "description": "Descripción opcional",
     "quantity": 50
   }
 ]
+- **Códigos HTTP:** 200 OK, 500 Internal Server Error
+- **Ejemplo curl:**
+curl -X GET http://localhost:8080/api/products
 
-## Listar productos
+## Obtener producto por ID
+- **Ruta:** /api/products/{id}
+- **Método:** GET
+- **Descripción:** Devuelve un producto específico
+- **Request Body:** ninguno
+- **Response (ejemplo JSON):**
 {
   "id": 1,
   "name": "Producto 1",
   "sku": "SKU001",
   "price": 100.0,
-  "description": "Descripción del producto",
+  "description": "Descripción opcional",
   "quantity": 50
 }
+- **Códigos HTTP:** 200 OK, 404 Not Found
+- **Ejemplo curl:**
+curl -X GET http://localhost:8080/api/products/1
 
-
-
+...y así con los endpoints POST, PUT y DELETE

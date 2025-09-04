@@ -1,13 +1,18 @@
-# Inventory Demo
+# Inventory API - ALEJANDRA JARAMILLO AA5 EV03
 
-Este proyecto es un **API REST para gestión de productos** en un inventario.
+## Ejecutar
+1. mvn clean package
+2. mvn spring-boot:run
 
-## Base URL
+## Swagger
+http://localhost:8080/swagger-ui/index.html
 
-http://localhost:8080
+## Endpoints principales
+- GET /api/products
+- GET /api/products/{id}
+- POST /api/products
+- PUT /api/products/{id}
+- DELETE /api/products/{id}
 
----
-
-## Endpoints y pruebas
-
-A continuación se muestran ejemplos de cómo probar los endpoints usando `curl` y Postman.
+## Repositorio
+https://github.com/alejandrajaramillo1376/inventory-api.git
